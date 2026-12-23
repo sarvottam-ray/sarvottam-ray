@@ -116,6 +116,33 @@ An interactive dashboard designed to analyze e-commerce sales performance and bu
 
 ---
 
+## 📊 My GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sarvottam-ray&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarvottam-ray&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sarvottam-ray&theme=tokyonight&hide_border=true" />
+</p>
+
+## 🌐 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/sarvottam-ray">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
+
+---
+
 <div align="center">
 
 ### 💡 "Without data, you're just another person with an opinion."
