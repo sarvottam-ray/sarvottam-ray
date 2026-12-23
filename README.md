@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=blueviolet" />
+<img src="https://komarev.com/ghpvc/?username=sarvottam-ray&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
 
 </div>
 
@@ -29,17 +29,24 @@ Hello! I'm a passionate **Data Analyst** who loves transforming raw data into me
 
 ## 🛠️ Technical Skills
 
-<div align="center">
+**📊 Data Analysis:** 
+Data Cleaning, EDA, Data Visualization, KPI Analysis
 
-<img src="https://skillicons.dev/icons?i=python,mysql,excel" />
+**📈 Microsoft Excel:** 
+Pivot Tables, VLOOKUP, SUMIFS, COUNTIFS,
+Conditional Formatting, Power Query
 
-</div>
+**📊 Power BI:** 
+Power Query, DAX, Data Modeling,
+Interactive Dashboards, Data Visualization
 
-**Data Analysis:** Data Cleaning, Data Visualization, Exploratory Data Analysis (EDA)
+**🗄️ SQL:** 
+Joins, Subqueries, CTE, Window Functions
 
-**Tools:** Microsoft Excel, Power BI, SQL, Python
+**🐍 Python:** 
+Pandas, NumPy, Matplotlib, Seaborn
 
-**Python Libraries:** Pandas, NumPy, Matplotlib, Seaborn
+
 
 ---
 
@@ -78,26 +85,27 @@ An interactive dashboard designed to analyze e-commerce sales performance and bu
 
 ---
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?sarvottam-ray=YOUR_SARVOTTAM-RAY&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://github-readme-streak-stats.demolab.com?sarvottam-ray=YOUR_SARVOTTAM-RAY&theme=tokyonight&hide_border=true" />
-
-</div>
 
 ---
 
-## 📈 Contribution Graph
+📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sarvottam-ray&show_icons=true&theme=tokyonight" height="170" />  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarvottam-ray&layout=compact&theme=tokyonight" height="170" />
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?sarvottam-ray=YOUR_SARVOTTAM-RAYE&theme=tokyo-night&hide_border=true" width="100%" />
+---
 
-</div>
+📈 Contribution Activity
 
+<p align="center">
+  <a href="https://github.com/sarvottam-ray">
+    <img src="https://streak-stats.demolab.com?user=sarvottam-ray&theme=tokyonight&hide_border=true" width="90%" />
+  </a>
+</p><p align="center">
+  <i>Always learning, building and improving!</i>
+</p>
 ---
 
 ## 🤝 Connect With Me
@@ -116,12 +124,7 @@ An interactive dashboard designed to analyze e-commerce sales performance and bu
 
 ---
 
-## 📊 My GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sarvottam-ray&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarvottam-ray&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
 
 ## 🔥 GitHub Streak
 
@@ -143,6 +146,15 @@ An interactive dashboard designed to analyze e-commerce sales performance and bu
 
 ---
 
+
+🤝 Let's Connect
+
+<p align="center">
+  <b>Turning Data Into Insights, One Project at a Time!</b>
+</p>
+
+---
+
 <div align="center">
 
 ### 💡 "Without data, you're just another person with an opinion."
@@ -150,4 +162,6 @@ An interactive dashboard designed to analyze e-commerce sales performance and bu
 **Thanks for visiting my profile! Keep Exploring, Keep Analyzing! 🚀**
 
 </div>
+
+
 
