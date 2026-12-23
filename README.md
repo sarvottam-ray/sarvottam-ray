@@ -57,7 +57,7 @@ An analytical project focused on understanding annual business performance throu
 
 **Tools:** Excel | Data Analysis | Data Visualization
 
-🔗 [View Project](YOUR_PROJECT_LINK_1)
+🔗 [View Project](https://github.com/sarvottam-ray/My-Data-Analytics-Project)
 
 ---
 
