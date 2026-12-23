@@ -1,63 +1,126 @@
 
-<h1 align="center">Hey 👋, I'm YOUR NAME</h1>
+<div align="center">
 
-<h3 align="center">
-  A Passionate Developer 🚀
-</h3>
+# 👋 Hey, I'm Sarvottam Ray!
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;I+love+building+projects;Always+learning+new+things" />
-</p>
+### 📊 Data Analyst | SQL | Python | Power BI | Excel
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Turning+Data+Into+Insights+%F0%9F%93%8A;Data+Analytics+Enthusiast+%F0%9F%9A%80;Exploring+Data+%7C+Creating+Impact" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=blueviolet" />
+
+</div>
 
 ---
 
-## 🙋‍♂️ About Me
+## 🚀 About Me
 
-- 🔭 Currently working on interesting projects
-- 🌱 Learning new technologies
-- 💻 Interested in Software Development
-- 🎯 Goal: Become a skilled developer
-- ⚡ Fun fact: I love coding!
+Hello! I'm a passionate **Data Analyst** who loves transforming raw data into meaningful insights and interactive dashboards.
 
-## 🛠️ Tech Stack
+- 📊 Interested in Data Analytics & Business Intelligence.
+- 🔍 Skilled in analyzing data and finding useful insights.
+- 📈 Love creating interactive dashboards and reports.
+- 🌱 Always learning new tools and technologies.
+- 🎯 Goal: Turning complex data into smart business decisions.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,react,nodejs,git,github,vscode" />
-</p>
+---
+
+## 🛠️ Technical Skills
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,mysql,excel" />
+
+</div>
+
+**Data Analysis:** Data Cleaning, Data Visualization, Exploratory Data Analysis (EDA)
+
+**Tools:** Microsoft Excel, Power BI, SQL, Python
+
+**Python Libraries:** Pandas, NumPy, Matplotlib, Seaborn
+
+---
+
+## 💼 My Projects
+
+### 📊 1. Data Analysis Annual Report 
+
+An analytical project focused on understanding annual business performance through data analysis and visualization.
+
+**Key Highlights:**
+- Analyzing annual sales performance.
+- Identifying important business trends.
+- Understanding customer behavior.
+- Generating meaningful business insights.
+
+**Tools:** Excel | Data Analysis | Data Visualization
+
+🔗 [View Project](YOUR_PROJECT_LINK_1)
+
+---
+
+### 🛒 2. E-Commerce Sales Dashboard
+
+An interactive dashboard designed to analyze e-commerce sales performance and business trends.
+
+**Key Highlights:**
+- Analyzing total sales and profit.
+- Tracking monthly sales trends.
+- Identifying top-performing products.
+- Understanding customer and regional performance.
+- Creating interactive visualizations.
+
+**Tools:** Power BI | Excel | Data Visualization
+
+🔗 [View Project](YOUR_PROJECT_LINK_2)
+
+---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight" />
-</p>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="48%" src="https://github-readme-streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
 
 ## 📈 Contribution Graph
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night" />
-</p>
+<div align="center">
 
-## 👀 Profile Visitors
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" width="100%" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=for-the-badge" />
-</p>
+</div>
+
+---
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-    LinkedIn
-  </a>
-  |
-  <a href="https://github.com/YOUR_USERNAME">
-    GitHub
-  </a>
-</p>
+<div align="center">
 
-<h3 align="center">✨ Thanks for visiting my profile! ✨</h3>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Without data, you're just another person with an opinion."
+
+**Thanks for visiting my profile! Keep Exploring, Keep Analyzing! 🚀**
+
+</div>
 
