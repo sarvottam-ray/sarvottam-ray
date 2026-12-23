@@ -74,7 +74,7 @@ An interactive dashboard designed to analyze e-commerce sales performance and bu
 
 **Tools:** Power BI | Excel | Data Visualization
 
-🔗 [View Project](YOUR_PROJECT_LINK_2)
+🔗 [View Project](https://github.com/sarvottam-ray/E-Commerce-Sales-Dashboard)
 
 ---
 
@@ -82,9 +82,9 @@ An interactive dashboard designed to analyze e-commerce sales performance and bu
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?sarvottam-ray=YOUR_SARVOTTAM-RAY&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="48%" src="https://github-readme-streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-streak-stats.demolab.com?sarvottam-ray=YOUR_SARVOTTAM-RAY&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -94,7 +94,7 @@ An interactive dashboard designed to analyze e-commerce sales performance and bu
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?sarvottam-ray=YOUR_SARVOTTAM-RAYE&theme=tokyo-night&hide_border=true" width="100%" />
 
 </div>
 
@@ -108,7 +108,7 @@ An interactive dashboard designed to analyze e-commerce sales performance and bu
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
 </a>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/sarvottam-ray">
 <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
 </a>
 
